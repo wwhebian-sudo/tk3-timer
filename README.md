@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# tk3-timer
+
+TK3 flip timer simulator for Ledong Kongzhi 2.0 written in **MicroPython**.
+
+- **Hardware / Platform**: Ledong Kongzhi 2.0 (MicroPython)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # 绿巨能 TK3 翻转计时器模拟器
 
 在乐动掌控 2.0（ESP32-S3，MicroPython 1.26.1，320×172 彩屏）上模拟绿巨能 TK3 无限翻转计时器：四面翻转计时/番茄钟/暂停/时钟/彩环可视化、加速度姿态检测、按键与 RGB/喇叭反馈、Wi-Fi 校时。
